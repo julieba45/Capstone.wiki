@@ -9,18 +9,18 @@ Delete Current User: DELETE /api/users/current
 Get Specific User Details: GET /api/users/:userId
 <------------------------------------------------->
 
-* Plant Management
+Plant Management
 * Get All Plants: GET /api/plants
 * Get Plant Details: GET /api/plants/:plantId
 
 
-* Cart Management
+Cart Management
 * Add Plant to Cart: POST /api/cart
 * Get All Order/Cart Details: GET /api/orders/:orderId
 * Update Cart Item Quantity: PUT /api/cart/:plantId //this would change the quantity of a specific plant in the user's cart
 * Remove Plant from Cart: DELETE /api/cart/:plantId // this would remove a specific plant from the user's cart 
 
-* Order Management
+Order Management
 * Checkout a cart: PUT /api/orders        
 //Plan: changing is_checked_out for a certain order, not creating anything (filter by current_user.id and isCheckOut=False, filtering to grab a specific order)  //this works because a current user only has one cart, and you are making sure that your filtering by the current user. 
 
